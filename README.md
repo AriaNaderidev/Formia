@@ -35,8 +35,8 @@ Most form builders make you ship their renderer. Formia's output is **one `.tsx`
 Requires Node 20.19+ or 22.12+.
 
 ```bash
-git clone https://github.com/AriaNaderidev/dynamic-form-generator.git
-cd dynamic-form-generator/form-generator
+git clone https://github.com/AriaNaderidev/Formia.git
+cd Formia
 npm install
 npm run dev            # http://localhost:5173
 ```
